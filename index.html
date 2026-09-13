@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TN-LANDGUARD — Tamil Nadu Land Acquisition Risk & Delay Prediction System</title>
+  <meta name="description" content="Predictive Analytics System for Early Detection of Land Acquisition Delays — Revenue and Disaster Management Department, Government of Tamil Nadu." />
+
+  <!-- Google Fonts: Inter, Noto Sans, Noto Sans Tamil -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            tn: {
+              navy: '#0B2545',
+              navydark: '#07172B',
+              navylight: '#133E68',
+              blue: '#1D4ED8',
+              gold: '#C28B14',
+              maroon: '#991B1B',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans', 'sans-serif'],
+            tamil: ['Noto Sans Tamil', 'Noto Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Government CSS Design System -->
+  <link rel="stylesheet" href="./src/styles/custom.css" />
+
+  <!-- Local React 18 & ReactDOM Runtime (100% Offline & Instant Load) -->
+  <script src="./react.production.min.js"></script>
+  <script src="./react-dom.production.min.js"></script>
+</head>
+<body class="bg-slate-100 text-slate-900 font-sans antialiased min-h-screen">
+  <!-- React Mount Root Element -->
+  <div id="root"></div>
+
+  <!-- TN-LANDGUARD Pre-Compiled Standalone Application Bundle -->
+  <script src="./app.bundle.js"></script>
+</body>
+</html>

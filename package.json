@@ -1,0 +1,26 @@
+{
+  "name": "tn-landguard",
+  "version": "1.0.0",
+  "description": "Tamil Nadu Land Acquisition Risk & Delay Prediction System — Smart India Hackathon 2026",
+  "main": "server.py",
+  "scripts": {
+    "build": "node build.js",
+    "build:py": "python build.py",
+    "dev": "python server.py 8080",
+    "start": "python server.py 8080",
+    "preview": "python server.py 8080"
+  },
+  "keywords": [
+    "smart-india-hackathon-2026",
+    "sih2026",
+    "land-acquisition",
+    "predictive-analytics",
+    "explainable-ai",
+    "tamil-nadu-government",
+    "random-forest",
+    "decision-support",
+    "responsive-web-application"
+  ],
+  "author": "SIH 2026 Team",
+  "license": "MIT"
+}
